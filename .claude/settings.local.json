@@ -9,7 +9,14 @@
       "Bash(npx --yes create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --use-npm --no-turbopack)",
       "Bash(yes \"n\")",
       "Bash(npm install:*)",
-      "Bash(npx --yes shadcn@latest init -d)"
+      "Bash(npx --yes shadcn@latest init -d)",
+      "Bash(npx shadcn@latest add card dialog input label select slider switch tabs textarea toggle toast progress badge separator sheet dropdown-menu -y)",
+      "Bash(npx shadcn@latest add card dialog input label select slider switch tabs textarea toggle sonner progress badge separator sheet dropdown-menu -y)",
+      "Bash(npx tsc:*)",
+      "Bash(npx next:*)",
+      "Bash(./node_modules/.bin/next lint:*)",
+      "Bash(npx --yes eslint src/)",
+      "Bash(npm run:*)"
     ]
   }
 }
