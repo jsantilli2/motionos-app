@@ -7,7 +7,9 @@
       "Bash(1:*)",
       "Bash(printf 'no\\\\nno\\\\n')",
       "Bash(npx --yes create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --use-npm --no-turbopack)",
-      "Bash(yes \"n\")"
+      "Bash(yes \"n\")",
+      "Bash(npm install:*)",
+      "Bash(npx --yes shadcn@latest init -d)"
     ]
   }
 }
